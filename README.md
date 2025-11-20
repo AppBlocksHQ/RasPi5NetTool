@@ -74,10 +74,10 @@ sudo mkdir /repo
 sudo chown $USER:$USER -R /repo
 ```
 
-#### Clone repo `RasPiNetTool`
+#### Clone repo `RasPi5NetTool`
 ```shell
 cd /repo
-git clone https://github.com/AppBlocksHQ/RasPiNetTool.git
+git clone https://github.com/AppBlocksHQ/RasPi5NetTool.git
 ```
 
 ***
@@ -85,7 +85,7 @@ git clone https://github.com/AppBlocksHQ/RasPiNetTool.git
 ## Configure Network
 #### Configure Ethernet eth0
 ```shell
-cd /repo/RasPiNetTool
+cd /repo/RasPi5NetTool
 sudo ./main.sh
 ```
 ***
