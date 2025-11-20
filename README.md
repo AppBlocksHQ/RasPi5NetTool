@@ -1,4 +1,4 @@
-# RasPiNetTool
+# RasPi5NetTool
 Easily manage Ethernet and Wi-Fi connections using nmcli on a Raspberry Pi, which runs OpenCV and Appblocks tools to visualize and control the Appblocks Demo Kit (ADK). Curious? Check out https://appblocks.io/.
 
 ***
